@@ -1,0 +1,15 @@
+C:\Users\isaqu\Desktop\exercicio 2 struct\bin\Debug\exercicio 2 struct.exe.config
+C:\Users\isaqu\Desktop\exercicio 2 struct\bin\Debug\exercicio 2 struct.exe
+C:\Users\isaqu\Desktop\exercicio 2 struct\bin\Debug\exercicio 2 struct.pdb
+C:\Users\isaqu\Desktop\exercicio 2 struct\obj\Debug\exercicio 2 struct.csproj.AssemblyReference.cache
+C:\Users\isaqu\Desktop\exercicio 2 struct\obj\Debug\exercicio 2 struct.csproj.CoreCompileInputs.cache
+C:\Users\isaqu\Desktop\exercicio 2 struct\obj\Debug\exercicio 2 struct.exe
+C:\Users\isaqu\Desktop\exercicio 2 struct\obj\Debug\exercicio 2 struct.pdb
+C:\Users\isaqu\Desktop\exercicio 2 struct\obj\Debug\exercicio 2 struct.exe.config
+F:\tpa\exercicio 2 struct\obj\Debug\exercicio 2 struct.csprojAssemblyReference.cache
+F:\tpa\exercicio 2 struct\obj\Debug\exercicio 2 struct.csproj.CoreCompileInputs.cache
+F:\tpa\exercicio 2 struct\obj\Debug\exercicio 2 struct.exe
+F:\tpa\exercicio 2 struct\obj\Debug\exercicio 2 struct.pdb
+F:\tpa\exercicio 2 struct\bin\Debug\exercicio 2 struct.exe.config
+F:\tpa\exercicio 2 struct\bin\Debug\exercicio 2 struct.exe
+F:\tpa\exercicio 2 struct\bin\Debug\exercicio 2 struct.pdb
